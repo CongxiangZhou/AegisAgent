@@ -7,6 +7,8 @@
 **Group**: 1
 **Status**: Active development (Apr 2026 – May 23, 2026)
 
+For the original team repository, including the full pull request history, see [liukefan821/AegisAgent](https://github.com/liukefan821/AegisAgent).
+
 ---
 
 ## Overview
